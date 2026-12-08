@@ -10,6 +10,7 @@ class Settings(BaseSettings):
     access_token_minutes: int = 60
     frontend_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://traffics-ai.infinityfreeapp.com"
     max_upload_mb: int = 250
+    upload_dir:str="./uploads"
     yolo_model_path: str = "./ml/models/yolo11n.pt"
 
     model_config = SettingsConfigDict(env_file="../.env", extra="ignore")
