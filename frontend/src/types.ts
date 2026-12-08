@@ -1,0 +1,5 @@
+export type Intersection = { id: number; name: string; city: string; latitude: number; longitude: number; roads: number; lane_data: {name:string;count:number;capacity:number}[]; monitoring:boolean; camera_count:number; density:number; congestion:string; demo:boolean; last_update:string }
+export type Camera = { id:number; name:string; camera_code:string; intersection_id:number|null; intersection:string|null; source_type:string; stream_configured:boolean; status:string; enabled:boolean; last_connected:string|null }
+export type Alert = { id:number; title:string; description:string; severity:string; status:string; intersection:string|null; simulated:boolean; created_at:string }
+export type Overview = { demo:boolean; monitoring:string; intersections:number; active_cameras:number; total_cameras:number; vehicles_detected:number; average_density:number; congested_roads:number; active_alerts:number; uptime:string; traffic_trend:{time:string;vehicles:number;density:number}[]; vehicle_distribution:{name:string;value:number}[]; intersections_data:Intersection[]; alerts:Alert[] }
+export type User = { id:number; email:string; name:string; role:string }
