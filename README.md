@@ -25,7 +25,7 @@ Requirements: Python 3.11+, Node.js 20+, and npm. PostgreSQL is optional; SQLite
    npm run dev
    ```
 
-Open http://localhost:5173. API docs are at http://localhost:8000/docs. Local demo login: `admin@traffic.ai` / `TrafficDemo!2026`.
+Open http://localhost:5173. API docs are at https://traffic-ai-ijhe.onrender.com. Local demo login: `admin@traffic.ai` / `TrafficDemo!2026`.
 
 ## What is implemented
 
@@ -48,7 +48,7 @@ Install `pip install -r requirements-vision.txt`, put compatible Ultralytics wei
 
 Set `DATABASE_URL=postgresql+psycopg://user:password@host:5432/traffic_ai` and install `psycopg[binary]`. Run migrations with `alembic upgrade head` from `backend`. Use HTTPS, a strong secret, a private upload volume and a restricted `FRONTEND_ORIGINS` in hosted deployments. The included Compose file starts API, UI and PostgreSQL for a local deployment.
 
-For Docker Compose, copy `.env.example` to `.env`, replace `SECRET_KEY`, then run `docker compose up --build`. The UI is served at http://localhost:8080 and the API at http://localhost:8000/docs.
+For Docker Compose, copy `.env.example` to `.env`, replace `SECRET_KEY`, then run `docker compose up --build`. The UI is served at http://localhost:8080 and the API at https://traffic-ai-ijhe.onrender.com.
 
 ## Signal algorithm and limits
 

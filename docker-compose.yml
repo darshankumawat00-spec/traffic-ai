@@ -27,7 +27,7 @@ services:
     build:
       context: ./frontend
       args:
-        VITE_API_URL: http://localhost:8000
+        VITE_API_URL: https://traffic-ai-ijhe.onrender.com
     ports: ["8080:80"]
     depends_on: [api]
 volumes:

@@ -3,7 +3,7 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install --legacy-peer-deps
 COPY . .
-ARG VITE_API_URL=http://localhost:8000
+ARG VITE_API_URL=https://traffic-ai-ijhe.onrender.com
 ENV VITE_API_URL=$VITE_API_URL
 RUN npm run build
 FROM nginx:1.27-alpine

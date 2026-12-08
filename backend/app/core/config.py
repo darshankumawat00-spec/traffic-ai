@@ -8,8 +8,7 @@ class Settings(BaseSettings):
     database_url: str = "sqlite:///./traffic_ai.db"
     secret_key: str = "dev-only-change-this-secret"
     access_token_minutes: int = 60
-    frontend_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
-    upload_dir: str = "../storage/uploads"
+    frontend_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://traffics-ai.infinityfreeapp.com"
     max_upload_mb: int = 250
     yolo_model_path: str = "./ml/models/yolo11n.pt"
 
